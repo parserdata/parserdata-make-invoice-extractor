@@ -1,9 +1,9 @@
+![Make.com](https://img.shields.io/badge/Make.com-workflow-blue)
+![ParserData](https://img.shields.io/badge/ParserData-API-green)
+
 # ParserData + Make.com: Google Drive document extraction
 
 Automatically extract structured data from documents uploaded to Google Drive using Make.com and the [ParserData API](https://parserdata.com/parserdata-api), then save clean JSON results back to Drive.
-
-![Make.com](https://img.shields.io/badge/Make.com-workflow-blue)
-![ParserData](https://img.shields.io/badge/ParserData-API-green)
 
 ## What this scenario does
 
